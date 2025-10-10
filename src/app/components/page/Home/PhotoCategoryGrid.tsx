@@ -12,35 +12,69 @@ import RecommandImage7 from "@/../../public/推薦07.png";
 export default function PhotoCategoryGrid() {
   return (
     <>
-      <div className="container relative z-50 grid h-full w-4/5 grid-flow-row grid-cols-2 gap-2 p-3 md:grid-flow-col md:grid-rows-2">
-        <div className="relative col-span-2 h-full md:col-span-3 md:row-span-2">
-          <Image src={RecommandImage} fill alt="" />
-          <Image src={RecommandImage} alt="" height={240} />
+      <div className="container relative z-20 mt-8 grid h-full w-4/5 grid-flow-row grid-cols-2 gap-4 md:grid-flow-col md:grid-rows-2 lg:mt-20 lg:gap-6">
+        <div className="relative col-span-2 h-full overflow-hidden rounded-3xl md:col-span-3 md:row-span-2">
+          <Image src={RecommandImage} fill alt="" className="object-cover" />
+          <div className="absolute bottom-2 left-3 text-white">台中市-游泳</div>
+        </div>
 
+        <div className="relative overflow-hidden rounded-3xl md:col-span-1">
+          <Image
+            src={RecommandImage2}
+            alt=""
+            height={240}
+            className="h-full w-full object-cover"
+          />
           <div className="absolute bottom-2 left-3 text-white">台中市-游泳</div>
         </div>
-        <div className="relative md:col-span-1">
-          <Image src={RecommandImage2} alt="" height={240} />
+
+        <div className="relative overflow-hidden rounded-3xl md:col-span-1">
+          <Image
+            src={RecommandImage3}
+            alt=""
+            height={240}
+            className="h-full w-full object-cover"
+          />
           <div className="absolute bottom-2 left-3 text-white">台中市-游泳</div>
         </div>
-        <div className="relative md:col-span-1">
-          <Image src={RecommandImage3} alt="" height={240} />
+
+        <div className="relative overflow-hidden rounded-3xl md:col-span-1">
+          <Image
+            src={RecommandImage4}
+            alt=""
+            height={240}
+            className="h-full w-full object-cover"
+          />
           <div className="absolute bottom-2 left-3 text-white">台中市-游泳</div>
         </div>
-        <div className="relative md:col-span-1">
-          <Image src={RecommandImage4} alt="" height={240} />
+
+        <div className="relative overflow-hidden rounded-3xl md:col-span-1">
+          <Image
+            src={RecommandImage5}
+            alt=""
+            height={240}
+            className="h-full w-full object-cover"
+          />
           <div className="absolute bottom-2 left-3 text-white">台中市-游泳</div>
         </div>
-        <div className="relative md:col-span-1">
-          <Image src={RecommandImage5} alt="" height={240} />
+
+        <div className="relative overflow-hidden rounded-3xl md:col-span-1">
+          <Image
+            src={RecommandImage6}
+            alt=""
+            height={240}
+            className="h-full w-full object-cover"
+          />
           <div className="absolute bottom-2 left-3 text-white">台中市-游泳</div>
         </div>
-        <div className="relative md:col-span-1">
-          <Image src={RecommandImage6} alt="" height={240} />
-          <div className="absolute bottom-2 left-3 text-white">台中市-游泳</div>
-        </div>
-        <div className="relative md:col-span-1">
-          <Image src={RecommandImage7} alt="" height={240} />
+
+        <div className="relative overflow-hidden rounded-3xl md:col-span-1">
+          <Image
+            src={RecommandImage7}
+            alt=""
+            height={240}
+            className="h-full w-full object-cover"
+          />
           <div className="absolute bottom-2 left-3 text-white">台中市-游泳</div>
         </div>
       </div>

@@ -4,7 +4,7 @@ import BannerPng from "@/../../public/bn.png";
 import SearchIcon from "@/../../public/searchl.svg";
 export default function Banner() {
   return (
-    <div className="relative min-h-[480px]">
+    <div className="relative min-h-[250px] md:min-h-[480px]">
       <Image src={BannerPng} alt="Banner" fill className="w-full bg-cover" />
 
       <div className="absolute bottom-8 left-6 w-5/6 md:bottom-32 md:left-32">

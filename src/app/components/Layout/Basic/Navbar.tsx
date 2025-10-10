@@ -2,9 +2,11 @@ import React from "react";
 import Image from "next/image";
 import LogoPng from "@/../../public/logo.png";
 import Link from "next/link";
+
+/** - 上方導覽 */
 export default function Navbar() {
   return (
-    <div className="container navbar z-10 w-full bg-white md:w-2/3">
+    <header className="navbar sticky top-0 z-40 w-full bg-white backdrop-blur">
       <div className="navbar-start">
         <Link className="btn btn-ghost text-xl" href={"/"}>
           <Image alt="" src={LogoPng} width={150} height={50} />
@@ -13,26 +15,26 @@ export default function Navbar() {
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
           <li>
-            <a>最新活動</a>
+            <Link href="/#activity">最新活動</Link>
           </li>
-          <li>
+          {/* <li>
             <a>活動心得分享</a>
-          </li>
+          </li> */}
 
-          <li>
+          {/* <li>
             <a>運動賽事</a>
-          </li>
+          </li> */}
 
-          <li className="z-50">
+          <li className="z-30">
             <details>
               <summary>我的運動</summary>
               <ul className="w-40 bg-white p-2">
-                <li>
+                {/* <li>
                   <a>每月進度提醒</a>
-                </li>
-                <li>
+                </li> */}
+                {/* <li>
                   <a>設定當月目標</a>
-                </li>
+                </li> */}
                 <li>
                   <a>分享訓練成果</a>
                 </li>
@@ -46,8 +48,12 @@ export default function Navbar() {
       </div>
       <div className="navbar-end relative">
         <div className="hidden gap-2 md:flex">
-          <a className="btn btn-primary">註冊</a>
-          <a className="btn btn-outline">登入</a>
+          <Link href="/auth/register" className="btn btn-primary">
+            註冊
+          </Link>
+          <Link href="/auth/login" className="btn btn-outline">
+            登入
+          </Link>
         </div>
 
         <div className="dropdown">
@@ -72,15 +78,15 @@ export default function Navbar() {
             className="menu dropdown-content menu-sm absolute right-2 z-[1] mt-3 w-52 rounded-box bg-white p-2"
           >
             <li>
-              <a>最新活動</a>
+              <Link href="/#activity">最新活動</Link>
             </li>
-            <li>
+            {/* <li>
               <a>活動心得分享</a>
-            </li>
+            </li> */}
 
-            <li>
+            {/* <li>
               <a>運動賽事</a>
-            </li>
+            </li> */}
 
             <li>
               <a>我的運動</a>
@@ -88,13 +94,13 @@ export default function Navbar() {
                 <li>
                   <a>每月進度提醒</a>
                 </li>
-                <li>
+                {/* <li>
                   <a>設定當月目標</a>
-                </li>
+                </li> */}
 
-                <li>
+                {/* <li>
                   <a>分享訓練成果</a>
-                </li>
+                </li> */}
 
                 <li>
                   <a>運動行事曆</a>
@@ -104,6 +110,6 @@ export default function Navbar() {
           </ul>
         </div>
       </div>
-    </div>
+    </header>
   );
 }
